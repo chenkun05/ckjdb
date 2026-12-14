@@ -1,0 +1,10 @@
+﻿# 本地临时文件
+_tmp/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# 凭据（永远不要提交）
+.git-credentials
+.env
